@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "aitividades12.11/1.0.0": {
+        "runtime": {
+          "aitividades12.11.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "aitividades12.11/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

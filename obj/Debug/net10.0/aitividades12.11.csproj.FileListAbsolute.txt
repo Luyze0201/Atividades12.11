@@ -1,0 +1,14 @@
+C:\Users\443172\Downloads\aitividades12.11\obj\Debug\net10.0\aitividades12.11.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\443172\Downloads\aitividades12.11\obj\Debug\net10.0\aitividades12.11.AssemblyInfoInputs.cache
+C:\Users\443172\Downloads\aitividades12.11\obj\Debug\net10.0\aitividades12.11.AssemblyInfo.cs
+C:\Users\443172\Downloads\aitividades12.11\obj\Debug\net10.0\aitividades12.11.csproj.CoreCompileInputs.cache
+C:\Users\443172\Downloads\aitividades12.11\bin\Debug\net10.0\aitividades12.11.exe
+C:\Users\443172\Downloads\aitividades12.11\bin\Debug\net10.0\aitividades12.11.deps.json
+C:\Users\443172\Downloads\aitividades12.11\bin\Debug\net10.0\aitividades12.11.runtimeconfig.json
+C:\Users\443172\Downloads\aitividades12.11\bin\Debug\net10.0\aitividades12.11.dll
+C:\Users\443172\Downloads\aitividades12.11\bin\Debug\net10.0\aitividades12.11.pdb
+C:\Users\443172\Downloads\aitividades12.11\obj\Debug\net10.0\aitividades12.11.dll
+C:\Users\443172\Downloads\aitividades12.11\obj\Debug\net10.0\refint\aitividades12.11.dll
+C:\Users\443172\Downloads\aitividades12.11\obj\Debug\net10.0\aitividades12.11.pdb
+C:\Users\443172\Downloads\aitividades12.11\obj\Debug\net10.0\aitividades12.11.genruntimeconfig.cache
+C:\Users\443172\Downloads\aitividades12.11\obj\Debug\net10.0\ref\aitividades12.11.dll
